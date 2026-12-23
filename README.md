@@ -9,16 +9,16 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://teleop.yellowsea-1b2af215.centralindia.azurecontainerapps.io/"><img src="assets/vision-rl.gif" width="100%" alt="A simulated robot arm picks up a red block and places it on the blue zone. A banner confirms the instruction is done."></a>
+      <a href="https://rishisasanala.github.io/robot-arm/"><img src="assets/vision-rl.gif" width="100%" alt="A simulated robot arm picks up a red block and places it on the blue zone. A banner confirms the instruction is done."></a>
       <br>
-      <b><a href="https://teleop.yellowsea-1b2af215.centralindia.azurecontainerapps.io/">Give the robot arm an instruction</a></b>
+      <b><a href="https://rishisasanala.github.io/robot-arm/">Give the robot arm an instruction</a></b>
       <br>
       Type "put the red block in the blue zone", or take the controls yourself.
     </td>
     <td width="50%" valign="top">
-      <a href="https://abcd.yellowsea-1b2af215.centralindia.azurecontainerapps.io/"><img src="assets/pick-place-abcd.gif" width="100%" alt="A simulated robot arm between four stations picks up a red block at station A, swings round and carries it to station C."></a>
+      <a href="https://rishisasanala.github.io/stations/"><img src="assets/pick-place-abcd.gif" width="100%" alt="A simulated robot arm between four stations picks up a red block at station A, swings round and carries it to station C."></a>
       <br>
-      <b><a href="https://abcd.yellowsea-1b2af215.centralindia.azurecontainerapps.io/">Send a block to another station</a></b>
+      <b><a href="https://rishisasanala.github.io/stations/">Send a block to another station</a></b>
       <br>
       Type "move the block to station C" and watch the arm carry it there.
     </td>
